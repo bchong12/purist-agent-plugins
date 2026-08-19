@@ -1,0 +1,26 @@
+{
+  "name": "purist-desktop",
+  "version": "0.1.0",
+  "description": "Design on a canvas that Claude can read and write to — built on web standards.",
+  "author": {
+    "name": "Purist",
+    "email": "uibuilder99@gmail.com"
+  },
+  "homepage": "https://purist.design",
+  "repository": "https://github.com/bchong12/purist-agent-plugins",
+  "license": "MIT",
+  "keywords": [
+    "purist",
+    "design",
+    "ui",
+    "canvas",
+    "html",
+    "css",
+    "design-to-code",
+    "code-to-design",
+    "mcp",
+    "design-system"
+  ],
+  "rules": "./rules",
+  "mcpServers": "./mcp.json"
+}

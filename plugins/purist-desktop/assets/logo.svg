@@ -1,0 +1,10 @@
+<!-- The Purist mark, as a square app tile.
+     Same geometry as the favicon in purist-web/src/render.ts and the landing
+     wordmark, so the consent screen, the browser tab and the site all agree.
+     Cream #f2f0ea on the app's own ground #161618. -->
+<svg xmlns="http://www.w3.org/2000/svg" width="120" height="120" viewBox="0 0 120 120">
+  <rect width="120" height="120" rx="27" fill="#161618"/>
+  <g transform="translate(39.375 30) scale(1.25)" fill="#f2f0ea">
+    <path fill-rule="evenodd" clip-rule="evenodd" d="M0 12.071L14.846 3.5l17.816 10.286v8.571l-14.846 8.572-8.908-5.143v17.143L0 37.786zM14.846 10.928l5.939 3.429v5.715l-5.939 3.428-5.939-3.428v-5.715z"/>
+  </g>
+</svg>

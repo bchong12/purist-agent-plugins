@@ -1,0 +1,45 @@
+{
+  "name": "purist-desktop",
+  "version": "0.1.0",
+  "description": "Design on a canvas that Codex can read and write to — built on web standards.",
+  "author": {
+    "name": "Purist",
+    "email": "uibuilder99@gmail.com",
+    "url": "https://purist.design"
+  },
+  "homepage": "https://purist.design",
+  "repository": "https://github.com/bchong12/purist-agent-plugins.git",
+  "license": "MIT",
+  "keywords": [
+    "purist",
+    "design",
+    "ui",
+    "canvas",
+    "html",
+    "css",
+    "design-to-code",
+    "code-to-design",
+    "prototyping",
+    "mcp",
+    "design-system"
+  ],
+  "mcpServers": "./mcp.json",
+  "interface": {
+    "displayName": "Purist Desktop",
+    "shortDescription": "Design on a canvas that Codex can read and write to.",
+    "longDescription": "Purist is a DOM-canvas design tool built on web standards. With this plugin, Codex can read your designs — structure, styles, and text — and write back to the canvas in real time. Use it to turn designs into code, generate UI from your codebase, and keep your designs in sync with the tools your team already uses.",
+    "developerName": "Purist",
+    "category": "Design",
+    "capabilities": ["Read", "Write"],
+    "websiteURL": "https://purist.design",
+    "privacyPolicyURL": "https://purist.design/privacy",
+    "brandColor": "#1A1A1A",
+    "composerIcon": "./assets/logo.svg",
+    "logo": "./assets/logo.svg",
+    "defaultPrompt": [
+      "Implement my design from Purist in my codebase, using my code conventions",
+      "Read the frame I have selected in Purist and describe its layout"
+    ],
+    "screenshots": []
+  }
+}

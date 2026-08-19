@@ -1,0 +1,13 @@
+{
+  "name": "purist-desktop",
+  "displayName": "Purist",
+  "version": "0.1.0",
+  "description": "Design on a canvas that Cursor can read and write to — built on web standards.",
+  "author": {
+    "name": "Purist",
+    "email": "uibuilder99@gmail.com"
+  },
+  "license": "MIT",
+  "keywords": ["cursor", "plugin", "mcp"],
+  "logo": "./assets/logo.svg"
+}
